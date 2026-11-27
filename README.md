@@ -31,7 +31,7 @@
 
 > *"Her şeyi kapalı kutularda yapmaktansa, işin mutfağında şeffaf bir şekilde birlikte üretiyoruz."*
 
-Merhaba! Ben **Görkem Murat Aktunç** (`secyafes`). Modern web ve mobil uygulamalar geliştiren bir **Fullstack Developer**, aynı zamanda ağ ve sistem güvenliği, zafiyet analizi ve penetrasyon testleri üzerine çalışan bir **Siber Güvenlik Uzmanıyım**.
+Merhaba! Ben **Görkem Murat Aktunç** (`secyafes`). Modern web ve mobil uygulamalar geliştiren bir **Fullstack Geliştiriciyim**, aynı zamanda ağ ve sistem güvenliği, zafiyet analizi ve penetrasyon testleri üzerine çalışıyıroum.
 
 Yüksek seviyeli modern web mimarilerinden (`Next.js`, `NestJS`, `Node.js`, `Laravel`, `Go`, `Flutter`) düşük seviyeli sistem programlamaya (`C`, `Rust`, `Assembly`), yapay zekâ ve veri biliminden (`PyTorch`, `TensorFlow`, `OpenCV`) kurumsal ağ güvenliğine kadar geniş bir teknik yelpazede uçtan uca, güvenli ve ölçeklenebilir çözümler üretiyorum.
 
